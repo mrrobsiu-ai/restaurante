@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú - Comedor Ely</title>
+    <style>
+        :root {
+            --rojo-ely: #a31d24; /* El tono de rojo de tu logo */
+            --blanco: #ffffff;
+            --overlay: rgba(0, 0, 0, 0.75);
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            /* Usamos tu logo de fondo con un filtro oscuro para que el texto resalte */
+            background: linear-gradient(var(--overlay), var(--overlay)), 
+                        url('logo.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--blanco);
+        }
+
+        .header-logo {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .logo-img {
+            max-width: 200px;
+            border-radius: 50%;
+            border: 3px solid var(--blanco);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            padding-bottom: 100px;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--rojo-ely);
+            padding-bottom: 5px;
+            margin-top: 30px;
+            color: #ffda79; /* Color crema para resaltar títulos */
+            text-transform: uppercase;
+            font-size: 1.2rem;
+        }
+
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 1.1rem;
+        }
+
+        .precio {
+            font-weight: bold;
+            color: #2ecc71; /* Verde para que el precio se vea claro */
+        }
+
+        .extra-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .extra-list li {
+            background: rgba(255,255,255,0.1);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        .sopa-domingo {
+            background: var(--rojo-ely);
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 30px;
+            font-weight: bold;
+            border: 2px solid gold;
+        }
+
+        /* Botón de WhatsApp flotante a la derecha abajo */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #25d366;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-logo">
+        <img src="logo.jpg" alt="Logo Comedor Ely" class="logo-img">
+    </div>
+
+    <div class="container">
+        <h2>Platos Principales</h2>
+        <div class="menu-item"><span>Pollo rostizado</span> <span class="precio">175</span></div>
+        <div class="menu-item"><span>Carne desmenuzada de res</span> <span class="precio">185</span></div>
+        <div class="menu-item"><span>Fajitas de pollo al ajillo</span> <span class="precio">190</span></div>
+        <div class="menu-item"><span>Pollo en salsa</span> <span class="precio">175</span></div>
+        <div class="menu-item"><span>Pollo asado</span> <span class="precio">210</span></div>
+        <div class="menu-item"><span>Carne de cerdo asada</span> <span class="precio">185</span></div>
+        <div class="menu-item"><span>Pollo en salsa jalapeña</span> <span class="precio">210</span></div>
+        <div class="menu-item"><span>Trocitos de cerdo en salsa</span> <span class="precio">185</span></div>
+
+        <h2>Antojitos y Comida Rápida</h2>
+        <div class="menu-item"><span>Hamburguesas</span> <span class="precio">100</span></div>
+        <div class="menu-item"><span>Hamburguesas con papa</span> <span class="precio">190</span></div>
+        <div class="menu-item"><span>Salchi papas</span> <span class="precio">90</span></div>
+        <div class="menu-item"><span>Perros calientes</span> <span class="precio">90</span></div>
+        <div class="menu-item"><span>Papa rellena</span> <span class="precio">70</span></div>
+        <div class="menu-item"><span>Puchetas</span> <span class="precio">70</span></div>
+        <div class="menu-item"><span>Tacos</span> <span class="precio">70</span></div>
+        <div class="menu-item"><span>Pollo frito con papas</span> <span class="precio">185</span></div>
+
+        <h2>Bebidas y Complementos</h2>
+        <ul class="extra-list">
+            <li>Frescos naturales</li>
+            <li>Gaseosas</li>
+            <li>Jugos</li>
+            <li>Agua</li>
+            <li>Pan</li>
+            <li>Y más...</li>
+        </ul>
+
+        <div class="sopa-domingo">
+            🍲 LOS DOMINGOS: DELICIOSA SOPA DE RES
+        </div>
+    </div>
+
+    <!-- Botón de WhatsApp App Directo -->
+    <a href="https://wa.me" class="whatsapp-float" target="_blank">
+        <span>📲 Hacer Pedido</span>
+    </a>
+
+</body>
+</html>
